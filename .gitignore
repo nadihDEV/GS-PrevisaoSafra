@@ -1,0 +1,4 @@
+bin/
+obj/
+*.user
+evidencia_saida.txt
